@@ -203,6 +203,8 @@ html.opened .chime .chime-txt{display:none}
 .bism{width:min(62vw,250px);height:auto;margin:0 auto}
 .blessing{max-width:27ch;margin:20px auto 4px;font-style:italic;font-size:1.22rem;line-height:1.4;color:var(--sage-2)}
 .names{display:flex;flex-direction:column;align-items:center;margin:.2em 0 .25em;font-weight:300;font-style:italic;font-size:clamp(3.3rem,17vw,4.7rem);line-height:.95;color:var(--sage);outline:none}
+.names .parent{display:block;margin:.5em 0 .2em;font-size:clamp(1rem,4.4vw,1.15rem);font-weight:400;line-height:1.35;color:var(--muted);letter-spacing:.01em}
+.names .parent span{font-style:normal;font-weight:500;color:var(--ink);letter-spacing:.02em}
 .names .amp{font-weight:400;font-size:.62em;line-height:1.15;color:var(--gold-2)}
 .lede{max-width:31ch;margin:12px auto 0;font-style:italic;font-size:1.15rem;line-height:1.5;color:var(--muted)}
 .date-row{display:grid;grid-template-columns:1fr auto 1.75fr auto 1fr;align-items:center;max-width:370px;margin:30px auto 0}
@@ -353,6 +355,8 @@ textarea.input{resize:vertical;min-height:96px}
 .foot-names{margin:16px 0 0;font-style:italic;font-size:2.2rem;line-height:1.1;color:var(--sage)}
 .foot-names span{color:var(--gold-2);font-size:.85em}
 .foot-date{margin:8px 0 0;font-size:.8rem;font-weight:600;letter-spacing:.34em;padding-left:.34em;color:var(--gold-ink)}
+.foot-families{margin:18px auto 0;max-width:32ch;font-style:italic;font-size:1.08rem;line-height:1.5;color:var(--muted)}
+.foot-families span{font-style:normal;font-weight:500;color:var(--ink);white-space:nowrap}
 .foot-note{margin:14px auto 0;max-width:28ch;font-style:italic;color:var(--muted)}
 .fab{position:fixed;right:calc(16px + env(safe-area-inset-right));bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;transform:translateY(160%);visibility:hidden;transition:transform .5s var(--ease),visibility 0s linear .5s;padding-inline:1.6em}
 @media (min-width:640px){.fab{right:calc(50% - 280px + 16px)}}
@@ -488,7 +492,11 @@ textarea.input{resize:vertical;min-height:96px}
       <svg class="orn" aria-hidden="true" data-hero style="--i:1"><use href="#orn"/></svg>
       <p class="blessing" data-hero style="--i:2">With the blessings of Allah Almighty and the love of our families,</p>
       <h1 class="names" id="names" tabindex="-1" data-hero style="--i:3">
-        <span>Rafay</span><span class="amp">&amp;</span><span>Kashmala</span>
+        <span>Rafay</span>
+        <span class="parent">son of <span>Mr. &amp; Mrs. Mansoor Malik</span></span>
+        <span class="amp">&amp;</span>
+        <span>Kashmala</span>
+        <span class="parent">daughter of <span>Mr. &amp; Mrs. Ijaz Ali</span></span>
       </h1>
       <p class="lede" data-hero style="--i:4">Join them as they unite in the sacred bond of Nikkah, beginning a beautiful new chapter filled with love, mercy, and countless blessings, Insha’Allah.</p>
 
@@ -726,6 +734,7 @@ textarea.input{resize:vertical;min-height:96px}
     <svg class="sec-rule" aria-hidden="true"><use href="#orn"/></svg>
     <p class="foot-names">Rafay <span>&amp;</span> Kashmala</p>
     <p class="foot-date">23 · 01 · 2027</p>
+    <p class="foot-families">With love from the families of<br><span>Mr. &amp; Mrs. Mansoor Malik</span> &amp; <span>Mr. &amp; Mrs. Ijaz Ali</span></p>
     <p class="foot-note">We look forward to celebrating with you, Insha’Allah.</p>
     <p class="foot-online nojs-only"><a href="https://rafaymalik640-creator.github.io/rafay-kashmala/" target="_blank" rel="noopener">Open the full invitation in your browser</a></p>
   </footer>
